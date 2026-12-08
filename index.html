@@ -36,6 +36,7 @@
     .portrait{margin:1.4rem 0 0;width:min(100%,16rem);aspect-ratio:4/5;overflow:hidden;background:#efdfca;border:1px solid var(--line);border-radius:2px}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
     .location-note{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1rem;margin:1.1rem 0;padding-block:.85rem;border-block:1px solid var(--line)}.location-note p{flex:1 1 13rem}.location-note figure{margin:0;flex:0 0 7.5rem}.location-note img{display:block;width:100%;height:auto;border-radius:2px}.location-note figcaption{font-size:.75rem;line-height:1.3;margin-top:.35rem}
     .offers{list-style:none;margin:0;padding:0}.offers li{border-top:1px solid var(--line);padding-block:.8rem .95rem}.offers h3{font:600 1.42rem/1.16 var(--serif);margin:0 0 .24rem}.offers p{color:var(--muted)}
+    .offers .offer-with-image{display:grid;grid-template-columns:minmax(0,1fr) clamp(3.5rem,13vw,5.4rem);gap:.85rem;align-items:start}.offer-with-image img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:2px}
     footer{font-size:.82rem;color:var(--muted)}footer .bar{min-height:4.2rem}
     @media(max-width:700px){.wrap{width:calc(100% - 2rem)}.bar{min-height:4rem}.hero,.split{grid-template-columns:1fr}.hero{gap:1.8rem}.plate{max-width:32rem;width:100%;aspect-ratio:4/3}.letter{font-size:clamp(10rem,47vw,18rem)}h1{margin-block:.8rem 1rem}}
     @media(max-width:340px){.wrap{width:calc(100% - 1.5rem)}.bar{gap:.5rem}.nav{font-size:.8rem}.brand{max-width:9rem}h1{font-size:2.9rem}}
@@ -88,9 +89,9 @@
       <div class="wrap split">
         <div><p class="label">What I offer</p><h2 id="support-heading">Care &amp; support</h2><figure class="portrait"><img src="walking-together.jpg" alt="A couple walking together outdoors, arm in arm" loading="lazy" decoding="async"></figure></div>
         <ul class="offers">
-          <li><h3>Dementia &amp; end-of-life care</h3><p>Personalised care and companionship, with a focus on dignity, comfort and reassurance for individuals and their families.</p></li>
+          <li class="offer-with-image"><div><h3>Dementia &amp; end-of-life care</h3><p>Personalised care and companionship, with a focus on dignity, comfort and reassurance for individuals and their families.</p></div><img src="end-of-life-care.jpg" alt="Black-and-white illustration of two hands reaching toward each other" width="720" height="1280" loading="lazy" decoding="async"></li>
           <li><h3>Dementia courses &amp; online support</h3><p>Practical training for families, carers and professionals, plus online support for people navigating dementia, end-of-life care or grief.</p></li>
-          <li><h3>Carer retreats &amp; wellness travel</h3><p>Retreats for carers to rest and reconnect, and tailored support for medical and wellness trips in South Africa.</p></li>
+          <li class="offer-with-image"><div><h3>Carer retreats &amp; wellness travel</h3><p>Retreats for carers to rest and reconnect, and tailored support for medical and wellness trips in South Africa.</p></div><img src="south-africa-safari.jpg" alt="Ivory-toned illustration of a lion, butterflies and a waterside tree" width="720" height="1280" loading="lazy" decoding="async"></li>
           <li><h3>Travel companionship &amp; event management</h3><p>Support and companionship while travelling, and help planning gatherings and special occasions.</p></li>
         </ul>
       </div>
