@@ -32,6 +32,7 @@
     .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,7vw,6rem);align-items:start}
     h2{font-size:clamp(2.6rem,5.7vw,5rem);margin-top:.85rem;max-width:14ch}.prose{max-width:48ch;color:var(--muted);margin-top:.25rem}.prose p+p{margin-top:1rem}
     .connect{background:#37261d;color:#fbf7ef}.connect .prose{color:#eee0d0}
+    .contact-actions{display:flex;flex-wrap:wrap;gap:.65rem 1.25rem;margin-top:1rem;align-items:center}.contact-actions a{display:inline-flex;align-items:center;min-height:44px}.contact-actions .cta{margin:0;background:var(--paper);color:var(--ink);border-color:var(--paper);font-weight:650}.contact-actions .cta:hover{background:#efdfca;border-color:#efdfca}.contact-actions a:focus-visible{outline-color:var(--paper)}.contact-actions .phone{white-space:nowrap}
     .portrait{margin:1.4rem 0 0;width:min(100%,16rem);aspect-ratio:4/5;overflow:hidden;background:#efdfca;border:1px solid var(--line);border-radius:2px}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
     .location-note{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem 1rem;margin:1.1rem 0;padding-block:.85rem;border-block:1px solid var(--line)}.location-note p{flex:1 1 13rem}.location-note figure{margin:0;flex:0 0 7.5rem}.location-note img{display:block;width:100%;height:auto;border-radius:2px}.location-note figcaption{font-size:.75rem;line-height:1.3;margin-top:.35rem}
     .offers{list-style:none;margin:0;padding:0}.offers li{border-top:1px solid var(--line);padding-block:.8rem .95rem}.offers h3{font:600 1.42rem/1.16 var(--serif);margin:0 0 .24rem}.offers p{color:var(--muted)}
@@ -98,8 +99,11 @@
       <div class="wrap split">
         <div><p class="label">Contact</p><h2 id="contact-heading">Get in touch</h2></div>
         <div class="prose">
-          <p>Enquiry details will be available here soon.</p>
-          <!-- Add an enquiry button once Chantal confirms the public WhatsApp number or email. -->
+          <p>Get in touch with Chantal to discuss care and support.</p>
+          <div class="contact-actions">
+            <a class="cta" href="https://wa.me/447570958002">Message on WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="phone" href="tel:+447570958002">+44 7570 958002</a>
+          </div>
         </div>
       </div>
     </section>
