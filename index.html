@@ -30,6 +30,7 @@
     .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,7vw,6rem);align-items:start}
     h2{font-size:clamp(2.6rem,5.7vw,5rem);margin-top:.85rem;max-width:14ch}.prose{max-width:48ch;color:var(--muted);margin-top:.25rem}.prose p+p{margin-top:1rem}
     .connect{background:#37261d;color:#fbf7ef}.connect .prose{color:#eee0d0}
+    .portrait{margin:1.4rem 0 0;width:min(100%,16rem);aspect-ratio:4/5;overflow:hidden;background:#efdfca;border:1px solid var(--line);border-radius:2px}.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
     .offers{list-style:none;margin:0;padding:0}.offers li{border-top:1px solid var(--line);padding-block:.8rem .95rem}.offers h3{font:1.2rem/1.25 var(--serif);margin:0 0 .24rem}.offers p{color:var(--muted)}
     footer{font-size:.82rem;color:var(--muted)}footer .bar{min-height:4.2rem}
     @media(max-width:700px){.wrap{width:calc(100% - 2rem)}.bar{min-height:4rem}.hero,.split{grid-template-columns:1fr}.hero{gap:1.8rem}.plate{max-width:32rem;width:100%;aspect-ratio:4/3}.letter{font-size:clamp(10rem,47vw,18rem)}h1{margin-block:.8rem 1rem}}
@@ -67,8 +68,7 @@
     </section>
     <section id="about" class="section" aria-labelledby="about-heading">
       <div class="wrap split">
-        <div><p class="label">About Arumcare</p><h2 id="about-heading">Meet Chantal</h2></div>
-        <!-- Add Chantal’s approved portrait when supplied. -->
+        <div><p class="label">About Arumcare</p><h2 id="about-heading">Meet Chantal</h2><figure class="portrait"><img src="chantal-portrait.jpg" alt="Portrait of Chantal" width="590" height="1280" loading="lazy" decoding="async"></figure></div>
         <div class="prose">
           <p>I’m Chantal. I bring nearly four decades of experience across personal care, hospitality and event management to my work with older adults and their families.</p>
           <p>Based between Oxford and Johannesburg, I work with private clients and families across Europe. I take time to understand what matters to each person, so their care feels familiar, respectful and personal.</p>
@@ -80,9 +80,10 @@
       <div class="wrap split">
         <div><p class="label">What I offer</p><h2 id="support-heading">Care &amp; support</h2></div>
         <ul class="offers">
-          <li><h3>Older adult care &amp; companionship</h3><p>Personal support for everyday life and meaningful occasions.</p></li>
-          <li><h3>Dementia &amp; end-of-life support</h3><p>Compassionate support for individuals and their families.</p></li>
-          <li><h3>Training, retreats &amp; online support</h3><p>Learning and support for families and fellow carers. Programme details to follow.</p></li>
+          <li><h3>Dementia &amp; end-of-life care</h3><p>Personalised care and companionship, with a focus on dignity, comfort and reassurance for individuals and their families.</p></li>
+          <li><h3>Dementia courses &amp; online support</h3><p>Practical training for families, carers and professionals, plus online support for people navigating dementia, end-of-life care or grief.</p></li>
+          <li><h3>Carer retreats &amp; wellness travel</h3><p>Retreats for carers to rest and reconnect, and tailored support for medical and wellness trips in South Africa.</p></li>
+          <li><h3>Travel companionship &amp; event management</h3><p>Support and companionship while travelling, and help planning gatherings and special occasions.</p></li>
         </ul>
       </div>
     </section>
